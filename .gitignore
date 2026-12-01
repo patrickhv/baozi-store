@@ -1,0 +1,27 @@
+# Maven
+target/
+
+# Eclipse
+bin/
+.metadata/
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+.env
+
+# Configuração local com credenciais
+/src/main/resources/application.properties
+
+# Configuracao local do banco de dados
+/src/main/resources/application.properties
